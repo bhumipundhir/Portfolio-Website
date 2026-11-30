@@ -594,11 +594,13 @@ header {
 }
 
 .card-top {
-    padding-top : 20px;
     display: flex;
+    flex-direction: row;     
     align-items: center;
-    gap: 16px;
-    margin-bottom: 20px;
+    justify-content: center; 
+    gap: 16px;                
+    padding: 12px 0;
+    text-align: left;
 }
 
 .skills i {
