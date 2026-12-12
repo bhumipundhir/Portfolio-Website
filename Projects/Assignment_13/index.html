@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Tepito</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,6..96,400;0,6..96,700;1,6..96,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+    
+        #hero {
+            width: 100%;
+            margin-top: 100px;
+            margin-left: 0;
+            padding-left: 30px;
+            padding-right: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .left {
+            width: 44%;
+            padding-left: 20px;
+            margin-top: -30px;
+        }
+        
+        .right {
+            margin-top: -30px;
+            width: 48%;
+            padding-left: 10px;
+        }
+
+        .alex {
+            height: 84vh;
+            width: 100%;
+        }
+
+        .alex img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .intro {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            margin-bottom: 40px;
+        }
+
+        .intro p {
+            font-size: 25px;
+        }
+
+        .line {
+            height: 1px;
+            width: 100%;
+            background-color: #111;
+        }
+
+        .description {
+            font-size: 4rem;
+            font-weight: 400;
+            line-height: 1.4;
+            letter-spacing: -2px;
+        }
+
+        #recent {
+            margin-top: 100px;
+        }
+
+        .fa-arrow-down {
+            padding-top: 80px;
+            padding-left: 48%;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 2rem;
+            font-style: italic;
+            margin-bottom: 120px;
+        }
+
+        .image {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            width: 100%;
+        }
+
+        .imgg {
+            width: 47%;
+            height: 500px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .imgg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .text {
+            margin-top: -500px;
+            padding-left: 30px;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: black;
+            font-size: 35px;
+            background-color: rgba(255, 255, 255, 0.6);
+            opacity: 0;
+        }
+
+        .imgg:hover .text {
+            opacity: 1;
+        }
+
+        #location {
+            padding: 120px 0;
+            text-align: center;
+        }
+
+        #location p {
+            font-size: 25px;
+            font-style: italic;
+        }
+
+        #location h1 {
+            font-size: 65px;
+            font-weight: 400;
+            margin: 35px 0 100px;
+        }
+
+        #location iframe {
+            width: 70%;
+            height: 600px;
+            border: none;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="nav">
+
+            <div class="name">
+                <h1>Alex Tepito</h1>
+            </div>
+
+            <div class="right-nav">
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><i class="fa-brands fa-instagram"></i></li>
+                </ul>
+            </div>
+
+        </div>
+    </header>
+
+
+    <section id="hero">
+
+        <div class="left">
+
+            <div class="alex">
+                <img src="https://images.squarespace-cdn.com/content/v1/5d28a8672179580001e9a780/1565972871014-J37WVTMYBCREGI4GS0Q4/profile.jpg" alt="Photographer">
+            </div>
+
+        </div>
+
+
+        <div class="right">
+
+            <div class="intro">
+                <p>Hello,</p>
+                <div class="line"></div>
+            </div>
+
+            <p class="description">
+                I'm a <i>photographer</i> based out of <strong>Los Angeles, CA.</strong>
+                I'm lucky to travel the world, documenting this
+                <i>beautiful</i> <strong>planet</strong> of <br>ours.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <div class="arrow">
+        <i class="fa-solid fa-arrow-down fa-3x"></i>
+    </div>
+
+
+    <section id="recent">
+
+        <p class="title">Recent Work</p>
+
+        <div class="image">
+
+            <div class="imgg">
+                <img src="Images/img1.png" alt="Recent Photography 1">
+                <div class="text">Pacific Northwest</div>
+            </div>
+
+            <div class="imgg">
+                <img src="Images/img2.png" alt="Recent Photography 2">
+                <div class="text">Southwest</div>
+            </div>
+
+            <div class="imgg">
+                <img src="Images/img3.png" alt="Recent Photography 3">
+                <div class="text">Southeast</div>
+            </div>
+
+            <div class="imgg">
+                <img src="Images/img4.png" alt="Recent Photography 4">
+                <div class="text">Northeast</div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section id="location">
+
+        <p>Current Location</p>
+
+        <h1>Marfa, Texas</h1>
+
+        <iframe
+            src="https://www.google.com/maps?q=Marfa,Texas&output=embed"
+            loading="lazy">
+        </iframe>
+
+    </section>
+
+
+    <footer id="footer">
+
+        <div class="footer-left">
+
+            <h1>Alex Tepito</h1>
+
+            <p>
+                My entertaining and infrequent newsletter is full of stories, photography<br>
+                tips and images that don't make it to the blog.
+            </p>
+
+        </div>
+
+
+        <div class="footer-right">
+
+            <input type="email" placeholder="Email Address">
+
+            <button>Subscribe</button>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

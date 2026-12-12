@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            
+        }
+        body{
+            height: 100vh;
+            /* background-color: rgba(255, 235, 170, 0.83); */
+            background: radial-gradient(#fff7e8, #d7be7f);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            line-height: 2;
+            
+        }
+        .con{
+            height: 90vh;
+            width: 23%;
+            background-color: white;
+            border-radius: 20px;
+        }
+        .con:hover{
+            box-shadow: -5px 5px 5px 2px rgba(172, 168, 162, 0.792);
+            transform: translateY(-10px);
+        }
+        .image{
+            background-image: url(https://img.magnific.com/premium-photo/focus-photo-pasta-dish-from-gourmet-restaurant_1246444-78517.jpg?semt=ais_hybrid&w=740&q=80/);
+            background-size: cover;
+            height: 30%;
+            width: 100%;
+            border-top-right-radius: 20px;
+            border-top-left-radius: 20px;
+        }
+        .content{
+            height: 70%;
+            width: 100%;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            padding: 20px 20px;
+        }
+        p{
+            line-height: 1px;
+            color: gray;
+        }
+        h4{
+            padding-top: 20px;
+        }
+        ul{
+            list-style-type: none;
+            padding-left: 25px;
+        }
+        ul li{
+            padding-left: 20px;
+            border-bottom: 1px dashed rgb(190, 190, 190);
+        }
+        #steps {
+            list-style: none;
+            padding-top: 10px;
+            counter-reset: step-counter;
+        }
+        #steps li {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 12px;
+            counter-increment: step-counter;
+        }
+        .Ingredients{
+            padding-top: 8px;
+        }
+
+        #steps li::before {
+            content: counter(step-counter);
+            width: 32px;
+            height: 32px;
+            min-width: 32px;
+            background-color: #F28C28;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 15px;
+            font-weight: bold;
+        }
+        input:checked+span{
+            text-decoration: line-through;
+            color: grey;
+        }
+        span{
+            padding-left: 17px;
+        }
+    </style>
+</head>
+<body>
+    <div class="con">
+        <div class="image"></div>
+        <div class="content">
+            <h3>Vegetable Pasta</h3>
+            <p>Serve 2 · Meal</p>
+            <h4>Ingredients</h4>
+            <ul class="Ingredients">
+                <li><label><input type="checkbox"><span>2 bowl boiled pasta</span></input></label></li>
+                <li><label><input type="checkbox"><span>chopped vegetables</span></input></label></li>
+                <li><label><input type="checkbox"><span>2 tbsp olive oil</span></input></label></li>
+                <li><label><input type="checkbox"><span>salt & pepper</span></input></label></li>
+            </ul>
+            <h4>Steps</h4>
+            <ol id="steps">
+                <li>Boil the pasta until it's tender</li>
+                <li>Saute the chopped vegetables</li>
+                <li>Mix Pasta in veggies and prinkle salt and pepper</li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            background: radial-gradient(white, lightgrey);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            height: 70%;
+            width: 30%;
+            border-radius: 20px;
+            background: linear-gradient(135deg, blue, aqua);
+            padding: 5px;
+        }
+        .inner{
+            overflow: hidden;
+            height: 100%;
+            width: 100%;
+            background-color: #fff;
+            border-radius: 18px;
+            pointer-events: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+            position: relative; /*so that effect is visible only on inner*/
+        }
+        .circle{
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, blue, aqua);
+            color: #fff;
+            font-size: 3rem;
+            font-weight: 700;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        h4{
+            text-transform: uppercase;
+            font-weight: normal;
+            color: blueviolet;
+        }
+        .button{
+            height: 20%;
+            width: 100%;
+            /* border: 1px solid black; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .button a{
+            height: 90%;
+            width: 25%;
+            /* border: 1px solid black; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            border-radius: 14px;
+            background: whitesmoke;
+            color: blueviolet;
+            text-decoration: none;
+            gap: 10px;
+        }
+        .button a p{
+            color: black;
+        }
+        .button a:hover{
+            background: blueviolet;
+            color: #fff;
+            transition: .2s ease;
+            transform: translateY(-5px);
+        }
+        .button a:hover p{
+            color: #fff;
+        }
+        p{
+            text-align: center;
+        }
+
+        .inner::after{
+            content: "";  /*impo hai content dena even if u dont write anything in it*/
+            position: absolute; /*we need it above that box*/
+            height: 100%;
+            width: 50%;
+            /* border: 1px solid black; */
+            transform: skew(-20deg);
+            background: linear-gradient(120deg, transparent, rgba(255,255,255,.7), transparent);
+            left: -100%;
+            transition: left .6s ease;
+            /* overflow: hidden; */
+            pointer-events: none;
+        }
+        .box:hover .inner::after{ 
+            left: 130%;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="inner">
+            <div class="circle">
+                BP
+            </div>
+            <h1>Bhumi Pundhir</h1>
+            <h4>Web Developer</h4>
+            <div class="button">
+                <a href="tel:+91 9251293700"><i class="fas fa-phone"></i>
+                    <p>Call</p>
+                </a>
+                <a href="mailto:bhumipundhir07@gmail.com"><i class="fas fa-envelope"></i>
+                    <p>E-mail</p>
+                </a>
+                <a href="wa.me/+91 9251293700/"><i class="fab fa-whatsapp"></i>
+                    <p>Whatsapp</p>
+                </a>
+            </div>
+            <p>Ajmer, Rajasthan, India <br> 
+            .BhumiPundhir.com</p>
+        </WWWdiv>
+    </div>
+</body>
+</html>
